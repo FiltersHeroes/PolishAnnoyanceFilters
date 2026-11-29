@@ -2,10 +2,9 @@
 ||filepuma.com/updates3$_,doc,uritransform=/^(https:\/\/www\.filepuma\.com)(\/updates3)/$1\/pl$2/
 ||filepuma.com/updates3$_,doc,uritransform=/^\/updates/\/pl\/updates/
 ||mokrenosy.pl/*/avada-nicescroll.js$script
+||mozillapl.org/index_offline.html$doc,reason="1970 Houston, mamy problem. Serwer ma urlop - zapraszamy w przyszłym tygodniu ;)"
 ||rootblog.pl/wp-json/csco/v1/more-nextpost/$redirect=noop.txt,xhr
-!www.youtube.com##ytd-browse[page-subtype="home"] ytd-rich-grid-row, ytd-browse[page-subtype="home"] #contents.ytd-rich-grid-row:style(display:contents !important)
-*##.buttonHomepage:remove()
-*##.containerHomepage:remove()
+*##:is(.buttonHomepage, .containerHomepage):remove()
 ~1login.wp.pl,open.fm,~poczta.wp.pl,wp.pl,~www.wp.pl##+js(ra, href, a[data-st-area="Header-back"])
 ~1login.wp.pl,open.fm,~poczta.wp.pl,wp.pl,~www.wp.pl##[data-st-area="Header"] > div > figure[style^="border-color"]:has(+ a[data-st-area="Header-back"])
 ~1login.wp.pl,open.fm,~poczta.wp.pl,wp.pl,~www.wp.pl##a[data-st-area="Header-back"]::before
