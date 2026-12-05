@@ -3,8 +3,8 @@
 ! Polish Annoyance Filters - Other Elements
 ! Codename: Other Elements
 ! Description: Filtry ukrywające i blokujące różne inne irytujące elementy.
-! Last modified: Sat, 05 Dec 2026, 23:48 UTC+01:00
-! Version: 2026.12.5.1
+! Last modified: Sat, 05 Dec 2026, 23:52 UTC+01:00
+! Version: 2026.12.5.2
 ! Expires: 2 days
 ! Najnowsza wersja zawsze na: https://github.com/FiltersHeroes/PolishAnnoyanceFilters
 ! Zgłoszenia:
@@ -13,7 +13,7 @@
 ! License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/deed)
 ! Homepage: https://polishannoyancefilters.netlify.app
 ! Maintainer: Filters Heroes
-! Aktualizacja: sob, 05 gru 2026, 23:48 UTC+01:00
+! Aktualizacja: sob, 05 gru 2026, 23:52 UTC+01:00
 !
 !
 !
@@ -890,9 +890,8 @@ pl.wps.com##.wps-fdb, .ops-popup__panel
 planeta.pl###quiz--article, .quiz__article
 planeta.pl##.poll
 plastcom.pl###test
-player.pl##+js(ra, style, .mobile-app-notification[hidden] + .top-bar, stay)
-player.pl##+js(set-attr, .mobile-app-notification, hidden, '')
-player.pl##.mobile-app-notification
+player.pl##.mobile-app-notification + .top-bar { top: 0 !important }
+player.pl##.mobile-app-notification { display: none !important }
 plenti.app##.bg-marketingInfoBa
 plotek.pl##.related_quiz
 plus.pl##.disney-sg-banner
