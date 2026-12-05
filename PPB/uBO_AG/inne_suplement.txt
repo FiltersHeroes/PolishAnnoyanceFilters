@@ -1,3 +1,5 @@
+player.pl##+js(ra, style, .mobile-app-notification[hidden] + .top-bar, stay)
+player.pl##+js(set-attr, .mobile-app-notification, hidden, '')
 *##:is(.buttonHomepage, .containerHomepage):remove()
 ~1login.wp.pl,open.fm,~poczta.wp.pl,wp.pl,~www.wp.pl##+js(ra, href, a[data-st-area="Header-back"])
 ~1login.wp.pl,open.fm,~poczta.wp.pl,wp.pl,~www.wp.pl##[data-st-area="Header"] > div > figure[style^="border-color"]:has(+ a[data-st-area="Header-back"])
