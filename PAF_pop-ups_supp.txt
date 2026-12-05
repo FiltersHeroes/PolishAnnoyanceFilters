@@ -160,8 +160,9 @@ pl.blogpascher.com##.CampaignType--fullscreen.Campaign.trenton-campaign
 pl.blogpascher.com##:root.om-position-popup body:style(overflow-y: hidden !important)
 pl.hinative.com##+js(set-cookie, fullscreen_app_recommend, true)
 pl.hinative.com##+js(set-cookie, fullscreen_register_recommend, true)
-player.pl###nscorepop-wrapper, #nscorepop-content
 player.pl##+js(ra, style, body[style*="overflow"], stay)
+player.pl##+js(set-attr, '#nscorepop-wrapper, #nscorepop-content', hidden, '')
+player.pl##+js(set-attr, '.__ipPerunElement[style*="position"]', hidden, '')
 playstation.com##+js(acis, $, PopupManager)
 polskiekoldry.pl,sklepzrowerami.pl##.apc-effect-blur:style(filter: none !important)
 polskiekoldry.pl,sklepzrowerami.pl##.fancybox-overlay:has(.apc_modal)
