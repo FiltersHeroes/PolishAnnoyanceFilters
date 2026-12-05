@@ -825,9 +825,8 @@ pl.wps.com##.wps-fdb, .ops-popup__panel
 planeta.pl###quiz--article, .quiz__article
 planeta.pl##.poll
 plastcom.pl###test
-player.pl##+js(ra, style, .mobile-app-notification[hidden] + .top-bar, stay)
-player.pl##+js(set-attr, .mobile-app-notification, hidden, '')
-player.pl##.mobile-app-notification
+player.pl##.mobile-app-notification + .top-bar { top: 0 !important }
+player.pl##.mobile-app-notification { display: none !important }
 plenti.app##.bg-marketingInfoBa
 plotek.pl##.related_quiz
 plus.pl##.disney-sg-banner
