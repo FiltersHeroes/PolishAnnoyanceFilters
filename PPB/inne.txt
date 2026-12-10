@@ -1,3 +1,4 @@
+!github.com###js-repo-pjax-container > .flash.flash-warn ~ turbo-frame #repo-content-pjax-container > .flash-warn.flash
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##bottom-sticky-container > div[class]:has(a[href*="wp.pl/"])
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##wp-back-bottombar-button.wp-comments-bottombar > #wp-back-bottombar-button
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##wp-back-button, #wp-sg-back-button, #back-bar
@@ -411,11 +412,10 @@ gemini.pl##swiper-carousel[class*="adserver"]
 gerda.pl##.swimmer
 gerde.pl##.floating-button
 germany.travel##.popover-country
-!github.com###js-repo-pjax-container > .flash.flash-warn ~ turbo-frame #repo-content-pjax-container > .flash-warn.flash
-github.com##div[id]:is(#discussions-header-wrapper, #sticky-header-backdrop).is-stuck { visibility: hidden !important }
-github.com##div[class*="prc-"][class*="is-stuck"][data-component="PageHeader"] { visibility: hidden !important }
 github.com##.Subhead:has(> h2:only-child):has(+ a[href*="/commit/"])
+github.com##div[class*="prc-"][class*="is-stuck"][data-component="PageHeader"] { visibility: hidden !important }
 github.com##div[data-testid="issue-metadata-sticky"] { visibility: hidden !important }
+github.com##div[id]:is(#discussions-header-wrapper, #sticky-header-backdrop).is-stuck { visibility: hidden !important }
 github.com##h2#comment-composer-heading
 github.com##h3 ~ details > summary:only-child
 github.com##h3:has(+ details > summary:only-child)
