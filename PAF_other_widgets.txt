@@ -3,8 +3,8 @@
 ! Polish Annoyance Filters - Other Elements
 ! Codename: Other Elements
 ! Description: Filtry ukrywające i blokujące różne inne irytujące elementy.
-! Last modified: Sat, 05 Dec 2026, 23:52 UTC+01:00
-! Version: 2026.12.5.2
+! Last modified: Thu, 10 Dec 2026, 06:50 UTC+01:00
+! Version: 2026.12.10.0
 ! Expires: 2 days
 ! Najnowsza wersja zawsze na: https://github.com/FiltersHeroes/PolishAnnoyanceFilters
 ! Zgłoszenia:
@@ -13,7 +13,7 @@
 ! License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/deed)
 ! Homepage: https://polishannoyancefilters.netlify.app
 ! Maintainer: Filters Heroes
-! Aktualizacja: sob, 05 gru 2026, 23:52 UTC+01:00
+! Aktualizacja: czw, 10 gru 2026, 06:50 UTC+01:00
 !
 !
 !
@@ -63,6 +63,7 @@
 ||widgets.dobrymechanik.pl/grupawp/autokult/search_mechanic.js
 ||widgets.okazje.info.pl^$third-party
 ||xiegarnia.pl/wp-content/themes/xiegarnia.pl-theme/assets/images/authors-label.png
+!github.com###js-repo-pjax-container > .flash.flash-warn ~ turbo-frame #repo-content-pjax-container > .flash-warn.flash
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##bottom-sticky-container > div[class]:has(a[href*="wp.pl/"])
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##wp-back-bottombar-button.wp-comments-bottombar > #wp-back-bottombar-button
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##wp-back-button, #wp-sg-back-button, #back-bar
@@ -257,7 +258,7 @@ cantino.pl###Form > div[style]:not([id], [class]):nth-of-type(6)
 caritas.pl###floating-pomagam, .one_proc, #floating-icons
 caritaspoznan.pl##.footer
 carrefour.pl###snrs-corner-pop
-carrefour.pl#?#.snrs-sp:has-text(/ogląda|kupił|dodał/)
+carrefour.pl##.snrs-sp.sp-bought
 castorama.pl##.loader-castorama-c
 castrol.com##footer > div > div.nv-parsys-component.nv-container
 catawiki.pl##body > .be-cornerlabel
@@ -476,9 +477,10 @@ gemini.pl##swiper-carousel[class*="adserver"]
 gerda.pl##.swimmer
 gerde.pl##.floating-button
 germany.travel##.popover-country
-github.com###js-repo-pjax-container > .flash.flash-warn ~ turbo-frame #repo-content-pjax-container > .flash-warn.flash
 github.com##.Subhead:has(> h2:only-child):has(+ a[href*="/commit/"])
-github.com##div[data-testid="issue-metadata-sticky"]
+github.com##div[class*="prc-"][class*="is-stuck"][data-component="PageHeader"] { visibility: hidden !important }
+github.com##div[data-testid="issue-metadata-sticky"] { visibility: hidden !important }
+github.com##div[id]:is(#discussions-header-wrapper, #sticky-header-backdrop).is-stuck { visibility: hidden !important }
 github.com##h2#comment-composer-heading
 github.com##h3 ~ details > summary:only-child
 github.com##h3:has(+ details > summary:only-child)
