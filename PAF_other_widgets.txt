@@ -3,8 +3,8 @@
 ! Polish Annoyance Filters - Other Elements
 ! Codename: Other Elements
 ! Description: Filtry ukrywające i blokujące różne inne irytujące elementy.
-! Last modified: Thu, 10 Dec 2026, 06:50 UTC+01:00
-! Version: 2026.12.10.0
+! Last modified: Fri, 11 Dec 2026, 08:42 UTC+01:00
+! Version: 2026.12.11.0
 ! Expires: 2 days
 ! Najnowsza wersja zawsze na: https://github.com/FiltersHeroes/PolishAnnoyanceFilters
 ! Zgłoszenia:
@@ -13,7 +13,7 @@
 ! License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/deed)
 ! Homepage: https://polishannoyancefilters.netlify.app
 ! Maintainer: Filters Heroes
-! Aktualizacja: czw, 10 gru 2026, 06:50 UTC+01:00
+! Aktualizacja: pią, 11 gru 2026, 08:42 UTC+01:00
 !
 !
 !
@@ -258,7 +258,7 @@ cantino.pl###Form > div[style]:not([id], [class]):nth-of-type(6)
 caritas.pl###floating-pomagam, .one_proc, #floating-icons
 caritaspoznan.pl##.footer
 carrefour.pl###snrs-corner-pop
-carrefour.pl##.snrs-sp.sp-bought
+carrefour.pl##.snrs-sp:is(.sp-bought, .sp-people)
 castorama.pl##.loader-castorama-c
 castrol.com##footer > div > div.nv-parsys-component.nv-container
 catawiki.pl##body > .be-cornerlabel
