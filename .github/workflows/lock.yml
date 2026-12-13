@@ -3,6 +3,7 @@ name: 'Blokada wątków'
 on:
   schedule:
     - cron: '0 0 * * *'
+      timezone: 'Europe/Warsaw'
 
 jobs:
   lock:
