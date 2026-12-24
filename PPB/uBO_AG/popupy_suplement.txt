@@ -77,6 +77,7 @@ kontigo.com.pl,macris.com.pl###newsletter-popup
 koty.pl,psy.pl##.ReactModal__Overlay:has(a[href*="/newsletter"])
 koty.pl,psy.pl##:root[style], body[class*="Modal"]:style(position: static !important; overflow-y: auto !important)
 krasnal.sklep.pl,nerdstore.pl##+js(set-cookie, posnewsletterpopup, 1)
+kresy.pl##body > div[style*="position: fixed"][style*="z-index"]
 kurspolskiego.pl##.modal-open[class] div#main:style(filter: none !important)
 kwit.pl##+js(set-cookie, no-postal, true)
 lalorraine.pl,sw-rita.pl##.sg-popup-overlay, .sgpb-popup-dialog-main-div-wrapper
