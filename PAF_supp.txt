@@ -35,7 +35,7 @@ polishannoyancefilters.netlify.app##+js(set, pafDetect, true)
 wielkopolska.tv#@##floating-player
 !#endif
 ! Filtry potrzebne przed RTM
-zakupy.auchan.pl#@#:root[style], body[style]:style(overflow-y: auto !important)
+!
 !
 !
 !@ >>>>>>>> https://raw.githubusercontent.com/PolishRoboDogHouse/polish-ads-filter/RTM/cookies_filters/cookies_uB_AG.txt
@@ -135,8 +135,8 @@ allegro.pl,allegrolokalnie.pl##.main-wrapper:style(scrollbar-gutter: auto !impor
 allegro.pl,allegrolokalnie.pl##div[data-analytics-category="allegro.gdpr.consents"], div[data-analytics-category="allegro.rodo.consents"]
 allegro.pl,allegrolokalnie.pl,erli.pl,softpos.eu,talentdays.pl##body[class]:style(overflow-y: auto !important)
 allegrolokalnie.pl###opbox-gdpr-consents-modal
-allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
-allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl##:root[class]:is(.show--consent, .show-consent), :root[class]:is(.show--consent, .show-consent) body:style(overflow-y: auto !important)
+allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,dozegarka.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,leclerc-online.pl,leclerc.com.pl,leclercdrive.lublin.pl,leclerckatowice24.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
+allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,dozegarka.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,leclerc-online.pl,leclerc.com.pl,leclercdrive.lublin.pl,leclerckatowice24.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl##:root[class]:is(.show--consent, .show-consent), :root[class]:is(.show--consent, .show-consent) body:style(overflow-y: auto !important)
 alsen.pl,kakto.pl###RodoCookiesInfoFirst, .cookie-modal ~ .modal-backdrop
 altoserwis.pl,brzozowa13a.pl,mojaprzychodnia.com,nora.plichta.com.pl,papa-dance.pl###screen_popup_wrapper:has(#c00kie-popup)
 altoserwis.pl,brzozowa13a.pl,mojaprzychodnia.com,nora.plichta.com.pl,papa-dance.pl##.open-c00kie-settings
@@ -199,12 +199,15 @@ babyland.pl###xf-modal, .modal-backdrop
 baptysci.pl,powiatslawno.pl,szkolawielgus.pl,szpitalnawrzesinie.pl,umig.olkusz.pl##.gafancybox-overlay-fixed.gafancybox-overlay
 barbara.net.pl##.modal:has-text(RODO)
 barbara.net.pl,conversion.pl,dane.gov.pl,dyzurnet.pl,gertbhp.pl,makro.pl,qa-stack.pl##.modal-backdrop
+baumit.pl##.cookie-v3
+baumit.pl##a[onclick="return openCookie()"]
+baumit.pl##body.cookie-v3-open:style(overflow-y: auto !important)
 bbcpolska.com###home:style(padding-top: 0 !important)
 bebiprogram.pl,bobovita.pl##+js(set-cookie, cookie_necessary, 1)
 beko.com,burgerking.pl,bydgoszczak.pl,drogeriapigment.pl,katowiczak.pl,ksiaznicapodlaska.pl,lyko.com,nat.pl,podlaskie.eu,pozbruk.pl,siepomaga.pl,smsapi.pl,spidersweb.pl,starachowice.eu,tme.eu,trzymajsiecieplo.pl,viennahouse.com,vod3.pl,wmeritum.pl##body[style]:style(overflow-y: auto !important)
 beko.pl##.cookies-margin:style(top: 0 !important)
-beskidzka24.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,grupafachowiec.eu,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl##.cli-barmodal-open:style(overflow-y: auto !important; padding-right: 0 !important; margin-right: 0 !important)
-beskidzka24.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl###cookie-law-info-bar, #cookie-law-info-again, .cli-modal-backdrop, .cli-popupbar-overlay, .wt-cli-cookie-bar-container, #cliSettingsPopup
+beskidzka24.pl,betelgoldap.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,grupafachowiec.eu,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl##.cli-barmodal-open:style(overflow-y: auto !important; padding-right: 0 !important; margin-right: 0 !important)
+beskidzka24.pl,betelgoldap.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl###cookie-law-info-bar, #cookie-law-info-again, .cli-modal-backdrop, .cli-popupbar-overlay, .wt-cli-cookie-bar-container, #cliSettingsPopup
 bezpluga.pl,ckl.pl,dlahandlu.pl,eecpoland.eu,farmer.pl,frsih.pl,housemarket.pl,infodent24.pl,mckkatowice.pl,portalsamorzadowy.pl,portalspozywczy.pl,promocjada.pl,propertydesign.pl,propertynews.pl,ptwp.pl,pulshr.pl,rynekaptek.pl,rynekseniora.pl,rynekzdrowia.pl,sadyogrody.pl,spodekkatowice.pl,wnp.pl##.windowOpen:style(overflow-y: auto !important)
 bgk.pl##.dp--cookie-consent:style(overflow-y: auto !important)
 bgk.pl##.floating.cc-window, body.dp--cookie-consent::before
