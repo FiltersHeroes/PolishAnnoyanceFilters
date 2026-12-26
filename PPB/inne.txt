@@ -1,5 +1,3 @@
-ebooki.nowaera.pl##html:has(> body + div) { will-change: unset !important; transform: none !important }
-ebooki.nowaera.pl##html:has(> body + iframe:not([src])) { will-change: unset !important; transform: none !important }
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##bottom-sticky-container > div[class]:has(a[href*="wp.pl/"])
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##wp-back-bottombar-button.wp-comments-bottombar > #wp-back-bottombar-button
 1login.wp.pl,poczta.o2.pl,poczta.wp.pl,www.wp.pl#@##wp-back-button, #wp-sg-back-button, #back-bar
@@ -306,6 +304,8 @@ e-medest.pl,hiperpharm.pl##.banner-underpage
 e-stargard.pl##.hot-info-slider
 e-zikoapteka.pl##.banner-link, .background_banner
 ebok.vectra.pl###main-container > a[href="https://bm.pl/promocja-vectra-i-mastercard"]
+ebooki.nowaera.pl##html:has(> body + div) { will-change: unset !important; transform: none !important }
+ebooki.nowaera.pl##html:has(> body + iframe:not([src])) { will-change: unset !important; transform: none !important }
 eccoholiday.com###schowek
 echodnia.eu###toolbar
 edaxo.pl,wenko-sklep.pl###ecdp_popup
