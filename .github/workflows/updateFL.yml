@@ -11,7 +11,7 @@ on:
 jobs:
   Aktualizacja:
     runs-on: ubuntu-latest
-    container: ghcr.io/filtersheroes/sflb_image:3.0.11
+    container: ghcr.io/filtersheroes/sflb_image:3.0.18
     permissions:
       contents: write
     steps:
