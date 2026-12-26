@@ -3,8 +3,8 @@
 ! Polish Annoyance Filters - Newsletters
 ! Codename: Newsletters
 ! Description: Filtry ukrywające i blokujące newslettery (bez pop-upów).
-! Last modified: Mon, 21 Dec 2026, 23:10 UTC+01:00
-! Version: 2026.12.21.0
+! Last modified: Sat, 26 Dec 2026, 15:18 UTC+01:00
+! Version: 2026.12.26.0
 ! Expires: 3 days
 ! Najnowsza wersja zawsze na: https://github.com/FiltersHeroes/PolishAnnoyanceFilters
 ! Zgłoszenia:
@@ -13,7 +13,7 @@
 ! License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/deed)
 ! Homepage: https://polishannoyancefilters.netlify.app
 ! Maintainer: Filters Heroes
-! Aktualizacja: pon, 21 gru 2026, 23:10 UTC+01:00
+! Aktualizacja: sob, 26 gru 2026, 15:18 UTC+01:00
 !
 !
 !
@@ -469,6 +469,7 @@ dobredomy.pl###footerForm
 dobremiejsce.org##.popupaoc-button
 dobreprogramy.pl###phContent_SubscriptionsControl_lnkNewsletter
 dobrezabawki.com##.newsletter-control
+dobro-stany.pl##footer div.box:nth-of-type(5)
 dobry-kon.pl##.col-sm-3:nth-of-type(4)
 dobrzemieszkaj.pl##.box-22
 dojczland.info##.dahlia-form-row
@@ -850,6 +851,7 @@ kidsb2b.pl##div.footer-box:nth-of-type(3)
 kierunekspozywczy.pl###sb-newsletter
 kim24.pl###fboxNewsletter
 kim.elblag.pl##p > table > tbody > tr > td:nth-of-type(2)
+kingspaninsulation.pl##aside#navleft > a[href*="/Newsletter"]
 kingston.com##.s-footer__list--email
 kinguin.net###signup_kinguin_newsletter
 kiosk.ruch.com.pl##.footer-section--newsletter
@@ -1036,6 +1038,7 @@ mediaexpert.pl###section-newsletter, .m-newsletterBox
 medianarodowe.com##.widget_radium_newsletter
 mediarun.com,siecprzedsiebiorczychkobiet.pl##.vc_row-has-fill
 medicover.pl##.block-footer-menu-1 > .unbulleted.poziom1 > li:nth-of-type(4), .reg15
+medimask.pl##.shopify-section-group-footer-group .group-block:has(.email-signup-block)
 meditrendy.pl##div.wpb_row.row:nth-of-type(4) > .col-sm-12.wpb_column, .easymail_form_widget
 medme.pl##.newsletter-redesign
 melagu.pl##.ty-footer-form-block > .cm-processed-form
@@ -1222,6 +1225,7 @@ orlenoil.pl###WebPartWPQ3
 orsay.pl##.md\:min-w-\[500px\].md\:w-\[616px\].md\:px-16.md\:py-12.px-6.py-8
 osheeshop.eu##.footer-newsletter__box
 osheeshop.eu,zlotarybka24.com###subReqForm
+osprey-sklep.pl###newsletter-validate-detail.subscribe.form
 ostatniatawerna.pl###footer-section-bottom > .row > div[class]:first-of-type
 ostrowiecnr1.pl###formMailingDalej
 otop.org.pl##div.mcb-section.section:nth-of-type(9)
@@ -1866,6 +1870,7 @@ wydarzysie.pl###footer > .container > .tparent > div.tcell:nth-of-type(3)
 wydawnictwokobiece.pl##.panel-widget-style-for-13856-2-2-1.panel-widget-style > .textwidget > h3:nth-of-type(2) > strong, #text-6 > .textwidget > h4:nth-of-type(2), #text-6 > .textwidget > p:nth-of-type(5)
 wydawnictwoliterackie.pl##.newsletter_bcg
 wyklikane.pl##.post .mc4wp-form
+wykop.pl##.sidebar > article:has(#switch-newsletter-cta, [for="switch-newsletter-cta"])
 wymarzonyogrod.pl###contactable, #newsletter_ajax
 wynajmijhakera.pl##article + style + section > div:has(form [type="email"])
 wysokienapiecie.pl##.topbar__item.e-open-newsletter-box
@@ -1924,6 +1929,7 @@ quiosque.pl##div#footer-before-right div:has(> form[id*="newsletter"].subscribe)
 /btn-newsletter
 /button/newsletter.jpg
 /wp-content/plugins/wysija-newsletters
+||forms.freshmail.*/f/$subdocument,third-party
 ###bloc-newsletter:lang(pl)
 ###box-newsletter:lang(pl)
 ###box_newsletter:lang(pl)
